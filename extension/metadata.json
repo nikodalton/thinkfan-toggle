@@ -1,0 +1,6 @@
+{
+  "uuid": "thinkfan-toggle@local",
+  "name": "Thinkfan Toggle",
+  "description": "Fan control in the Quick Settings menu",
+  "shell-version": ["48", "49", "50", "51"]
+}

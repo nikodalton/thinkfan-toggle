@@ -1,0 +1,5 @@
+#!/bin/sh
+case "$1" in
+  auto|0|7|6|5|4|3|2|1) echo "level $1" > /proc/acpi/ibm/fan ;;
+  *) exit 1 ;;
+esac
